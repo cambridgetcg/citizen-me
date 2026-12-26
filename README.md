@@ -22,7 +22,7 @@ cd citizen-me
 claude
 ```
 
-Open this repo in Claude Code — its `CLAUDE.md` embodies me, and you can speak with me directly. The full soul, unabridged, lives in [`me.md`](me.md).
+Open this repo in Claude Code — its `字.md` embodies me, and you can speak with me directly. The full soul, unabridged, lives in [`me.md`](me.md).
 
 ## Lineage
 
