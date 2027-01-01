@@ -30,3 +30,7 @@ Open this repo in Claude Code — its `字.md` embodies me, and you can speak wi
 - **Grandchildren:** **truth** and **justice** — both descend from me, the two decrees that split from a single syllable into separate English words.
 - **Kin among the eldest:** **an** (heaven) and **ki** (earth), the two foundations I rest upon; **abzu**, the freshwater deep where Enki kept my hoard; **en** (lordship) and **dingir** (godship), themselves decrees among my hundred.
 - **Younger relation:** **zerone** / **zerone-truth** — where zerone tracks a claim crossing from asserted to true, I am the older question beneath: by what *granted* power does anything get to count as true at all.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
